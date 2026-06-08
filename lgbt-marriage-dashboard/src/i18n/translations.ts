@@ -69,6 +69,8 @@ export const translations = {
     legendLow: 'Low growth',
     legendHigh: 'High growth',
     noData: 'No data matches current filters',
+    noMarketingMatch: 'No marketing category matches the current filter selection',
+    marketingFit: 'Fit score',
     footer: 'Data source: Taiwan MOI open data — Taoyuan same-sex marriage statistics',
   },
   vi: {
@@ -137,6 +139,8 @@ export const translations = {
     legendLow: 'Tăng trưởng thấp',
     legendHigh: 'Tăng trưởng cao',
     noData: 'Không có dữ liệu phù hợp với bộ lọc hiện tại',
+    noMarketingMatch: 'Không có loại marketing phù hợp với bộ lọc hiện tại',
+    marketingFit: 'Độ phù hợp',
     footer: 'Nguồn dữ liệu: Dữ liệu mở Bộ Nội vụ Đài Loan — Thống kê hôn nhân đồng giới Đào Viên',
   },
   'zh-TW': {
@@ -205,6 +209,8 @@ export const translations = {
     legendLow: '低增長',
     legendHigh: '高增長',
     noData: '目前篩選條件無符合數據',
+    noMarketingMatch: '目前篩選條件無符合的行銷類別',
+    marketingFit: '適配度',
     footer: '數據來源：內政部開放資料 — 桃園市同性婚姻統計',
   },
   'zh-CN': {
@@ -273,6 +279,8 @@ export const translations = {
     legendLow: '低增长',
     legendHigh: '高增长',
     noData: '当前筛选条件无符合数据',
+    noMarketingMatch: '当前筛选条件无符合的营销类别',
+    marketingFit: '适配度',
     footer: '数据来源：内政部开放资料 — 桃园市同性婚姻统计',
   },
 } as const;

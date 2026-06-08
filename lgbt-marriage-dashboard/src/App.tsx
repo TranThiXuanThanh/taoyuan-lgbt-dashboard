@@ -83,7 +83,13 @@ function Dashboard() {
             year={filters.year}
           />
 
-          <MarketingInsights />
+          <MarketingInsights
+            data={filteredData}
+            totalMarriages={stats.totalMarriages}
+            ageTotals={stats.ageTotals}
+            incomeTotals={stats.incomeTotals}
+            marketingTotals={stats.marketingTotals}
+          />
         </div>
       </main>
 

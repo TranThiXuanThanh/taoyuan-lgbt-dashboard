@@ -1,9 +1,22 @@
+import { useMemo } from 'react';
+import type { DistrictRecord } from '../types';
 import { useLanguage } from '../i18n/LanguageContext';
+import type { TranslationKey } from '../i18n/translations';
+import { getProposalMeta, getRelevantMarketingProposals } from '../utils/marketingMatch';
 
 const insightIcons = ['📊', '🎯', '💎'];
-const proposalIcons = ['✈️', '🛡️', '🏠', '💒', '📱'];
 
-export function MarketingInsights() {
+interface MarketingInsightsProps {
+  data: DistrictRecord[];
+  totalMarriages: number;
+  ageTotals: Record<string, number>;
+  incomeTotals: Record<string, number>;
+  marketingTotals: Record<'travel' | 'insurance' | 'furniture' | 'wedding' | 'socialAds', number>;
+}
+
+export function MarketingInsights({
+  data, totalMarriages, ageTotals, incomeTotals, marketingTotals,
+}: MarketingInsightsProps) {
   const { t } = useLanguage();
 
   const insights = [
@@ -12,13 +25,13 @@ export function MarketingInsights() {
     { title: t('insight3Title'), text: t('insight3Text') },
   ];
 
-  const proposals = [
-    t('proposal1'),
-    t('proposal2'),
-    t('proposal3'),
-    t('proposal4'),
-    t('proposal5'),
-  ];
+  const matchedProposals = useMemo(
+    () => getRelevantMarketingProposals(
+      { totalMarriages, ageTotals, incomeTotals, marketingTotals, districtCount: data.length },
+      data,
+    ),
+    [data, totalMarriages, ageTotals, incomeTotals, marketingTotals],
+  );
 
   return (
     <section className="marketing-section">
@@ -39,14 +52,30 @@ export function MarketingInsights() {
 
       <div className="proposals-section card">
         <h3>{t('marketingProposals')}</h3>
-        <ul className="proposals-list">
-          {proposals.map((proposal, i) => (
-            <li key={proposal}>
-              <span className="proposal-icon">{proposalIcons[i]}</span>
-              <span>{proposal}</span>
-            </li>
-          ))}
-        </ul>
+
+        {matchedProposals.length === 0 ? (
+          <p className="no-marketing-match">{t('noMarketingMatch')}</p>
+        ) : (
+          <ul className={`proposals-list proposals-count-${matchedProposals.length}`}>
+            {matchedProposals.map((match) => {
+              const meta = getProposalMeta(match.key);
+              return (
+                <li key={match.key} className="proposal-match-card">
+                  <span className="proposal-icon">{meta.icon}</span>
+                  <div className="proposal-content">
+                    <span className="proposal-label">
+                      {t(meta.proposalKey as TranslationKey)}
+                    </span>
+                    <span className="proposal-fit">
+                      {t('marketingFit')}: {Math.round(match.fitScore)}%
+                    </span>
+                  </div>
+                </li>
+              );
+            })}
+          </ul>
+        )}
+
         <p className="marketing-conclusion">{t('marketingConclusion')}</p>
       </div>
     </section>
