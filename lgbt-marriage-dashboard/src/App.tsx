@@ -8,7 +8,6 @@ import { MapView } from './components/MapView';
 import { ChartsSection } from './components/ChartsSection';
 import { MarketingInsights } from './components/MarketingInsights';
 import { useFilteredData, aggregateStats } from './hooks/useFilteredData';
-import { useLanguage } from './i18n/LanguageContext';
 import type { FilterState } from './types';
 import './App.css';
 
@@ -28,7 +27,6 @@ function Dashboard() {
   const [filters, setFilters] = useState<FilterState>(() => getDefaultFilters(2025));
   const filteredData = useFilteredData(filters);
   const stats = aggregateStats(filteredData);
-  const { t } = useLanguage();
 
   if (loading) {
     return (
@@ -92,10 +90,6 @@ function Dashboard() {
           />
         </div>
       </main>
-
-      <footer className="footer">
-        <p>{t('footer')} · {data.meta.dataYear} · {data.meta.totalMarriages.toLocaleString()} records</p>
-      </footer>
     </div>
   );
 }

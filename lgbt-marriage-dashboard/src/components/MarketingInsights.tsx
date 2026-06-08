@@ -75,8 +75,6 @@ export function MarketingInsights({
             })}
           </ul>
         )}
-
-        <p className="marketing-conclusion">{t('marketingConclusion')}</p>
       </div>
     </section>
   );
