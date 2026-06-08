@@ -2,7 +2,7 @@
 
 Dashboard phân tích dữ liệu hôn nhân đồng giới tại thành phố Đào Viên (桃園市).
 
-**Live site:** https://thanhtthanhh.github.io/taoyuan-lgbt-dashboard/
+**Live site:** https://tranthixuanthanh.github.io/taoyuan-lgbt-dashboard/
 
 ## Cấu trúc
 

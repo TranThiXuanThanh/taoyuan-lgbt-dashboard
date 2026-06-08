@@ -239,6 +239,10 @@ async function main() {
   if (!parsed) {
     const csv114 = path.join(dataDir, 'opendata114Y031.csv');
     if (!fs.existsSync(csv114)) {
+      if (fs.existsSync(OUT)) {
+        console.log('No source CSV found — keeping existing public/data.json');
+        return;
+      }
       console.error('No data found. Place txt file in BigData folder or run data download first.');
       process.exit(1);
     }
@@ -246,7 +250,9 @@ async function main() {
     console.log('Using Taiwan MOI open data (2024/114)');
   }
 
-  const trends = await getYearlyTrends(dataDir);
+  const trends = (await getYearlyTrends(dataDir)).length
+    ? await getYearlyTrends(dataDir)
+    : JSON.parse(fs.readFileSync(OUT, 'utf8')).yearlyTrends ?? [];
   const prevYear = trends.length >= 2 ? trends[trends.length - 2] : null;
   const prevDistricts = prevYear
     ? (await parseGovCsv(path.join(dataDir, `opendata${prevYear.year - 1911}Y031.csv`))).districts
