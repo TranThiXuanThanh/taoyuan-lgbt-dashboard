@@ -1,0 +1,554 @@
+{
+  "meta": {
+    "source": "government-open-data",
+    "updatedAt": "2026-06-08T17:37:18.449Z",
+    "totalMarriages": 3474,
+    "dataYear": 2025
+  },
+  "districtData": [
+    {
+      "id": "taoyuan",
+      "name": {
+        "en": "Taoyuan District",
+        "vi": "Quận Đào Viên",
+        "zh-TW": "桃園區",
+        "zh-CN": "桃园区"
+      },
+      "lat": 24.9936,
+      "lng": 121.301,
+      "marriages": 700,
+      "growthRate": 17.3,
+      "avgIncome": 71520,
+      "ageGroups": {
+        "18-29": 57,
+        "30-44": 488,
+        "45-59": 147,
+        "60+": 8
+      },
+      "incomeLevels": {
+        "low": 94,
+        "medium": 245,
+        "high": 288,
+        "veryHigh": 73
+      },
+      "coupleTypes": {
+        "mm": 218,
+        "ff": 482,
+        "other": 0
+      },
+      "marketingInterest": {
+        "travel": 89,
+        "insurance": 84,
+        "furniture": 87,
+        "wedding": 91,
+        "socialAds": 94
+      }
+    },
+    {
+      "id": "zhongli",
+      "name": {
+        "en": "Zhongli District",
+        "vi": "Quận Trung Lệ",
+        "zh-TW": "中壢區",
+        "zh-CN": "中坜区"
+      },
+      "lat": 24.9537,
+      "lng": 121.2255,
+      "marriages": 696,
+      "growthRate": 16.2,
+      "avgIncome": 71632,
+      "ageGroups": {
+        "18-29": 76,
+        "30-44": 488,
+        "45-59": 127,
+        "60+": 5
+      },
+      "incomeLevels": {
+        "low": 97,
+        "medium": 244,
+        "high": 282,
+        "veryHigh": 73
+      },
+      "coupleTypes": {
+        "mm": 206,
+        "ff": 490,
+        "other": 0
+      },
+      "marketingInterest": {
+        "travel": 90,
+        "insurance": 85,
+        "furniture": 88,
+        "wedding": 92,
+        "socialAds": 95
+      }
+    },
+    {
+      "id": "guishan",
+      "name": {
+        "en": "Guishan District",
+        "vi": "Quận Quy Sơn",
+        "zh-TW": "龜山區",
+        "zh-CN": "龟山区"
+      },
+      "lat": 25.0167,
+      "lng": 121.35,
+      "marriages": 336,
+      "growthRate": 16.7,
+      "avgIncome": 71333,
+      "ageGroups": {
+        "18-29": 24,
+        "30-44": 232,
+        "45-59": 73,
+        "60+": 7
+      },
+      "incomeLevels": {
+        "low": 45,
+        "medium": 118,
+        "high": 138,
+        "veryHigh": 35
+      },
+      "coupleTypes": {
+        "mm": 112,
+        "ff": 224,
+        "other": 0
+      },
+      "marketingInterest": {
+        "travel": 89,
+        "insurance": 84,
+        "furniture": 87,
+        "wedding": 91,
+        "socialAds": 94
+      }
+    },
+    {
+      "id": "bade",
+      "name": {
+        "en": "Bade District",
+        "vi": "Quận Bát Đức",
+        "zh-TW": "八德區",
+        "zh-CN": "八德区"
+      },
+      "lat": 24.9333,
+      "lng": 121.3,
+      "marriages": 326,
+      "growthRate": 19.4,
+      "avgIncome": 72699,
+      "ageGroups": {
+        "18-29": 40,
+        "30-44": 241,
+        "45-59": 41,
+        "60+": 4
+      },
+      "incomeLevels": {
+        "low": 43,
+        "medium": 114,
+        "high": 133,
+        "veryHigh": 36
+      },
+      "coupleTypes": {
+        "mm": 83,
+        "ff": 243,
+        "other": 0
+      },
+      "marketingInterest": {
+        "travel": 91,
+        "insurance": 86,
+        "furniture": 89,
+        "wedding": 93,
+        "socialAds": 96
+      }
+    },
+    {
+      "id": "pingzhen",
+      "name": {
+        "en": "Pingzhen District",
+        "vi": "Quận Bình Trấn",
+        "zh-TW": "平鎮區",
+        "zh-CN": "平镇区"
+      },
+      "lat": 24.9167,
+      "lng": 121.2167,
+      "marriages": 317,
+      "growthRate": 14.4,
+      "avgIncome": 71079,
+      "ageGroups": {
+        "18-29": 49,
+        "30-44": 216,
+        "45-59": 49,
+        "60+": 3
+      },
+      "incomeLevels": {
+        "low": 51,
+        "medium": 111,
+        "high": 123,
+        "veryHigh": 32
+      },
+      "coupleTypes": {
+        "mm": 67,
+        "ff": 250,
+        "other": 0
+      },
+      "marketingInterest": {
+        "travel": 89,
+        "insurance": 84,
+        "furniture": 87,
+        "wedding": 91,
+        "socialAds": 94
+      }
+    },
+    {
+      "id": "yangmei",
+      "name": {
+        "en": "Yangmei District",
+        "vi": "Quận Dương Mai",
+        "zh-TW": "楊梅區",
+        "zh-CN": "杨梅区"
+      },
+      "lat": 24.9167,
+      "lng": 121.15,
+      "marriages": 243,
+      "growthRate": 11,
+      "avgIncome": 70321,
+      "ageGroups": {
+        "18-29": 30,
+        "30-44": 159,
+        "45-59": 53,
+        "60+": 1
+      },
+      "incomeLevels": {
+        "low": 39,
+        "medium": 85,
+        "high": 95,
+        "veryHigh": 24
+      },
+      "coupleTypes": {
+        "mm": 64,
+        "ff": 179,
+        "other": 0
+      },
+      "marketingInterest": {
+        "travel": 88,
+        "insurance": 83,
+        "furniture": 86,
+        "wedding": 90,
+        "socialAds": 93
+      }
+    },
+    {
+      "id": "luzhu",
+      "name": {
+        "en": "Luzhu District",
+        "vi": "Quận Lô Trúc",
+        "zh-TW": "蘆竹區",
+        "zh-CN": "芦竹区"
+      },
+      "lat": 25.05,
+      "lng": 121.2833,
+      "marriages": 227,
+      "growthRate": 22.7,
+      "avgIncome": 68899,
+      "ageGroups": {
+        "18-29": 26,
+        "30-44": 137,
+        "45-59": 57,
+        "60+": 7
+      },
+      "incomeLevels": {
+        "low": 41,
+        "medium": 79,
+        "high": 86,
+        "veryHigh": 21
+      },
+      "coupleTypes": {
+        "mm": 78,
+        "ff": 149,
+        "other": 0
+      },
+      "marketingInterest": {
+        "travel": 86,
+        "insurance": 81,
+        "furniture": 84,
+        "wedding": 88,
+        "socialAds": 91
+      }
+    },
+    {
+      "id": "longtan",
+      "name": {
+        "en": "Longtan District",
+        "vi": "Quận Long Đàm",
+        "zh-TW": "龍潭區",
+        "zh-CN": "龙潭区"
+      },
+      "lat": 24.8667,
+      "lng": 121.2167,
+      "marriages": 154,
+      "growthRate": 27.3,
+      "avgIncome": 72727,
+      "ageGroups": {
+        "18-29": 16,
+        "30-44": 114,
+        "45-59": 24,
+        "60+": 0
+      },
+      "incomeLevels": {
+        "low": 19,
+        "medium": 54,
+        "high": 64,
+        "veryHigh": 17
+      },
+      "coupleTypes": {
+        "mm": 36,
+        "ff": 118,
+        "other": 0
+      },
+      "marketingInterest": {
+        "travel": 91,
+        "insurance": 86,
+        "furniture": 89,
+        "wedding": 93,
+        "socialAds": 96
+      }
+    },
+    {
+      "id": "dayuan",
+      "name": {
+        "en": "Dayuan District",
+        "vi": "Quận Đại Viên",
+        "zh-TW": "大園區",
+        "zh-CN": "大园区"
+      },
+      "lat": 25.0667,
+      "lng": 121.2,
+      "marriages": 151,
+      "growthRate": 42.5,
+      "avgIncome": 72397,
+      "ageGroups": {
+        "18-29": 16,
+        "30-44": 110,
+        "45-59": 21,
+        "60+": 4
+      },
+      "incomeLevels": {
+        "low": 20,
+        "medium": 53,
+        "high": 61,
+        "veryHigh": 17
+      },
+      "coupleTypes": {
+        "mm": 55,
+        "ff": 96,
+        "other": 0
+      },
+      "marketingInterest": {
+        "travel": 90,
+        "insurance": 85,
+        "furniture": 88,
+        "wedding": 92,
+        "socialAds": 95
+      }
+    },
+    {
+      "id": "guanyin",
+      "name": {
+        "en": "Guanyin District",
+        "vi": "Quận Quán Âm",
+        "zh-TW": "觀音區",
+        "zh-CN": "观音区"
+      },
+      "lat": 25.0333,
+      "lng": 121.0833,
+      "marriages": 133,
+      "growthRate": 41.5,
+      "avgIncome": 69474,
+      "ageGroups": {
+        "18-29": 26,
+        "30-44": 83,
+        "45-59": 19,
+        "60+": 5
+      },
+      "incomeLevels": {
+        "low": 27,
+        "medium": 47,
+        "high": 47,
+        "veryHigh": 12
+      },
+      "coupleTypes": {
+        "mm": 26,
+        "ff": 107,
+        "other": 0
+      },
+      "marketingInterest": {
+        "travel": 87,
+        "insurance": 82,
+        "furniture": 85,
+        "wedding": 89,
+        "socialAds": 92
+      }
+    },
+    {
+      "id": "daxi",
+      "name": {
+        "en": "Daxi District",
+        "vi": "Quận Đại Khê",
+        "zh-TW": "大溪區",
+        "zh-CN": "大溪区"
+      },
+      "lat": 24.8833,
+      "lng": 121.2833,
+      "marriages": 104,
+      "growthRate": 9.5,
+      "avgIncome": 70308,
+      "ageGroups": {
+        "18-29": 21,
+        "30-44": 68,
+        "45-59": 11,
+        "60+": 4
+      },
+      "incomeLevels": {
+        "low": 21,
+        "medium": 36,
+        "high": 37,
+        "veryHigh": 10
+      },
+      "coupleTypes": {
+        "mm": 27,
+        "ff": 77,
+        "other": 0
+      },
+      "marketingInterest": {
+        "travel": 88,
+        "insurance": 83,
+        "furniture": 86,
+        "wedding": 90,
+        "socialAds": 93
+      }
+    },
+    {
+      "id": "xinwu",
+      "name": {
+        "en": "Xinwu District",
+        "vi": "Quận Tân Ổ",
+        "zh-TW": "新屋區",
+        "zh-CN": "新屋区"
+      },
+      "lat": 24.9667,
+      "lng": 121.0833,
+      "marriages": 54,
+      "growthRate": 38.5,
+      "avgIncome": 70148,
+      "ageGroups": {
+        "18-29": 9,
+        "30-44": 35,
+        "45-59": 8,
+        "60+": 2
+      },
+      "incomeLevels": {
+        "low": 10,
+        "medium": 19,
+        "high": 20,
+        "veryHigh": 5
+      },
+      "coupleTypes": {
+        "mm": 17,
+        "ff": 37,
+        "other": 0
+      },
+      "marketingInterest": {
+        "travel": 88,
+        "insurance": 83,
+        "furniture": 86,
+        "wedding": 90,
+        "socialAds": 93
+      }
+    },
+    {
+      "id": "fuxing",
+      "name": {
+        "en": "Fuxing District",
+        "vi": "Quận Phục Hưng",
+        "zh-TW": "復興區",
+        "zh-CN": "复兴区"
+      },
+      "lat": 24.7,
+      "lng": 121.35,
+      "marriages": 33,
+      "growthRate": 3.1,
+      "avgIncome": 72364,
+      "ageGroups": {
+        "18-29": 9,
+        "30-44": 24,
+        "45-59": 0,
+        "60+": 0
+      },
+      "incomeLevels": {
+        "low": 5,
+        "medium": 12,
+        "high": 12,
+        "veryHigh": 4
+      },
+      "coupleTypes": {
+        "mm": 4,
+        "ff": 29,
+        "other": 0
+      },
+      "marketingInterest": {
+        "travel": 90,
+        "insurance": 85,
+        "furniture": 88,
+        "wedding": 92,
+        "socialAds": 95
+      }
+    }
+  ],
+  "yearlyTrends": [
+    {
+      "year": 2020,
+      "total": 1001,
+      "taoyuan": 223,
+      "zhongli": 215,
+      "pingzhen": 101,
+      "bade": 89
+    },
+    {
+      "year": 2021,
+      "total": 1353,
+      "taoyuan": 305,
+      "zhongli": 285,
+      "pingzhen": 144,
+      "bade": 112
+    },
+    {
+      "year": 2022,
+      "total": 1796,
+      "taoyuan": 396,
+      "zhongli": 368,
+      "pingzhen": 188,
+      "bade": 141
+    },
+    {
+      "year": 2023,
+      "total": 2426,
+      "taoyuan": 498,
+      "zhongli": 486,
+      "pingzhen": 247,
+      "bade": 215
+    },
+    {
+      "year": 2024,
+      "total": 2925,
+      "taoyuan": 597,
+      "zhongli": 599,
+      "pingzhen": 277,
+      "bade": 273
+    },
+    {
+      "year": 2025,
+      "total": 3474,
+      "taoyuan": 700,
+      "zhongli": 696,
+      "pingzhen": 317,
+      "bade": 326
+    }
+  ]
+}
